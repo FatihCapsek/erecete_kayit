@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: erecete_kayıt
+    name: erecete_kayit
 
   datasource:
     url: jdbc:h2:mem:erecete_kayitdb;DB_CLOSE_DELAY=-1
