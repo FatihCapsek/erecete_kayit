@@ -1,3 +1,26 @@
+server:
+  port: 8080
+
 spring:
   application:
-    name: erecete_kayit
+    name: erecete_kayıt
+
+  datasource:
+    url: jdbc:h2:mem:erecete_kayitdb;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+app:
+  cors:
+    allowed-origins: http://localhost:3000,http://localhost:5173
