@@ -4,18 +4,18 @@ server:
 spring:
   application:
     name: erecete_kayit
-
   datasource:
-    url: jdbc:h2:mem:erecete_kayitdb;DB_CLOSE_DELAY=-1
-    driver-class-name: org.h2.Driver
+    url: jdbc:h2:file:./data/erecete_kayitdb;DB_CLOSE_ON_EXIT=FALSE
+    driverClassName: org.h2.Driver
     username: sa
     password:
-
   jpa:
     hibernate:
       ddl-auto: update
-    show-sql: false
-
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
   h2:
     console:
       enabled: true
